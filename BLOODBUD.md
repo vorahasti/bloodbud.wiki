@@ -1,4 +1,4 @@
-# BLOODBUD
+# INTRODUCTION
 In poorer countries, established supplies are limited and donors usually give blood when family or friends need a transfusion. Many donors donate as an act of charity, but in countries that allow paid donation some donors are paid. This project has been chosen to meet the requirements of blood banks and common people to reach out to blood quickly. 
 As compared to the existing system our project provides an application which is simpler, easy and convenient. Our system uses internet for connectivity user can search for a donor according to the required blood group and the nearest user’s information will pop up on the screen. Further the only job is to search for the user , contact him and get hold of the blood, thus saving the time that could have been wasted in searching the entire blood bank and the associates if the legible blood group
 The structure of project: [bloodbud](https://ibb.co/Cv0z7Vv)
